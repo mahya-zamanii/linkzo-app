@@ -23,3 +23,21 @@
 Homestead.json
 Homestead.yaml
 Thumbs.db
+
+
+# Private files
+.env
+.env.*
+!.env.example
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Logs
+/storage/logs/*.log
+*.log
+
+# IDE
+/.idea/
+.vscode/
